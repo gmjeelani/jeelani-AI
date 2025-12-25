@@ -1,0 +1,7 @@
+{
+  "name": "Jeelani AI - Urdu Text to Voice",
+  "description": "A sophisticated Urdu text-to-speech application featuring 10 distinct voice personalities powered by Gemini 2.5 Pro TTS.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
